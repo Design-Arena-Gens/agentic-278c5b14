@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+
+/* Focus styles */
+:focus-visible { outline: 3px solid #3498db; outline-offset: 2px; }
+
+/* Scrollbar (webkit) */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 8px; }
+
+.container-page { @apply flex min-h-screen; }
+.sidebar { @apply w-64 shrink-0 border-r bg-white; }
+.main { @apply flex-1 bg-gray-50; }
+
+.heading { @apply text-2xl font-semibold mb-4; }
+.subheading { @apply text-lg font-medium mb-2; }
+.card { @apply bg-white rounded-lg border p-4 shadow-sm; }
+.btn { @apply inline-flex items-center justify-center rounded-md px-4 py-2 font-medium focus-visible:outline-none transition-colors; }
+.btn-primary { @apply bg-primary text-white hover:bg-blue-600; }
+.btn-secondary { @apply bg-gray-100 hover:bg-gray-200; }
+.btn-success { @apply bg-success text-white hover:bg-green-600; }
+.input { @apply rounded-md border px-3 py-2 w-full focus:ring-2 focus:ring-primary; }
+.label { @apply text-sm font-medium text-gray-700; }
+.table { @apply w-full text-left; }
+.th { @apply text-xs uppercase tracking-wider text-gray-500; }
+.td { @apply py-2; }
+.badge { @apply inline-flex items-center rounded-full px-2 py-0.5 text-xs font-medium; }
+.badge-blue { @apply bg-blue-50 text-blue-700; }
+.badge-red { @apply bg-red-50 text-red-700; }
+.badge-green { @apply bg-green-50 text-green-700; }
